@@ -1492,4 +1492,64 @@ export const lstGames = [
         minutes: 15,
         rank: 1
     },
+    {
+        name: 'Oh My Pigeons',
+        desc: 'Es un party game rápido y humorístico publicado por Ravensburger donde los jugadores compiten por llenar su propio banco de parque con figuras de palomas antes que los demás.',
+        minPlayers: 2,
+        maxPlayers: 5,
+        difficulty: 2,
+        img: 'oh-my-pigeons.webp',
+        minutes: 15,
+        new: true,
+    },
+    {
+        name: 'Red Carpet',
+        desc: 'ambientado en una gala de premios en la época dorada de Hollywood (años 50), donde asumes el papel de un fotógrafo de prensa o paparazzi que compite por tomar las mejores fotografías de las celebridades en una alfombra roja física. ',
+        minPlayers: 2,
+        maxPlayers: 4,
+        difficulty: 3,
+        img: 'red-carpet.webp',
+        minutes: 30,
+        new: true
+    },
+    {
+        name: 'Duelo por Cardia',
+        desc: 'Cuatro facciones compiten por el poder en la ciudad mágica de Cardia (la Rebelión de los pantanos, los eruditos de la Academia, el Gremio y la Dinastía).',
+        minPlayers: 2,
+        maxPlayers: 4,
+        difficulty: 4,
+        img: 'duelo-por-cardia.webp',
+        minutes: 15,
+        new: true
+    },
+    {
+        name: 'Camel Up',
+        desc: 'Juego de carreras y apuestas en el desierto, donde los jugadores asumen el papel de aristócratas que intentan ganar la mayor cantidad de dinero prediciendo qué camellos ganarán o perderán cada etapa y la carrera completa.',
+        minPlayers: 3,
+        maxPlayers: 8,
+        difficulty: 3,
+        img: 'camel-up.webp',
+        minutes: 30,
+        new: true
+    },
+    {
+        name: 'Rummy',
+        desc: 'Juego de estrategia cuyo objetivo principal es ser el primer jugador en quedarse sin fichas o cartas, formando diversas combinaciones sobre la mesa',
+        minPlayers: 2,
+        maxPlayers: 4,
+        difficulty: 2,
+        img: 'rummy.webp',
+        minutes: 20,
+        new: true
+    },
+     {
+        name: 'Rummy',
+        desc: 'Juego de estrategia cuyo objetivo principal es ser el primer jugador en quedarse sin fichas o cartas, formando diversas combinaciones sobre la mesa',
+        minPlayers: 2,
+        maxPlayers: 4,
+        difficulty: 2,
+        img: 'rummy.webp',
+        minutes: 20,
+        new: true
+    },
 ]
