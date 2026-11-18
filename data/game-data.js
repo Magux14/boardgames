@@ -1542,13 +1542,13 @@ export const lstGames = [
         minutes: 20,
         new: true
     },
-     {
-        name: 'Rummy',
-        desc: 'Juego de estrategia cuyo objetivo principal es ser el primer jugador en quedarse sin fichas o cartas, formando diversas combinaciones sobre la mesa',
+    {
+        name: 'El laberinto mágico',
+        desc: 'Eres un aprendiz de mago que debe recuperar objetos perdidos en el patio de un castillo antes de que regrese el maestro, pero cuidado ¡hay paredes invisibles!',
         minPlayers: 2,
         maxPlayers: 4,
         difficulty: 2,
-        img: 'rummy.webp',
+        img: 'el-laberinto-magico.webp',
         minutes: 20,
         new: true
     },
