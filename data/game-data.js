@@ -1553,7 +1553,7 @@ export const lstGames = [
         rank: 4
     },
     {
-        name: 'pelate',
+        name: 'Pélate',
         desc: 'Compite para ser el primero en llevar a toda tu pandilla de prisioneros al helicóptero y escapar de la cárcel',
         minPlayers: 2,
         maxPlayers: 4,

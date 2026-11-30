@@ -128,22 +128,29 @@ export const GameListPage = () => {
         setFilterType(type);
     }
 
+    const removeAccents = (str) => {
+        return str
+            .normalize('NFD')
+            .replace(/[\u0300-\u036f]/g, '')
+            .toLowerCase();
+    };
+
     const applyFilters = () => {
         let lstFiltered = [...lstGames];
         if (filters.searchTerm) {
-            lstFiltered = lstFiltered.filter(item => item.name.toLowerCase().includes(filters.searchTerm));
+            lstFiltered = lstFiltered.filter(item =>
+                removeAccents(item.name).includes(removeAccents(filters.searchTerm))
+            );
         }
 
         if (filters.hardSearch) {
             lstFiltered = lstFiltered.filter(item => item.maxPlayers == filters.selectedPlayers);
-        } else {
-            if (filters.selectedPlayers != -1) {
-                if (filters.selectedPlayers >= 10) {
-                    lstFiltered = lstFiltered.filter(item => item.maxPlayers >= filters.selectedPlayers);
+        } else if (filters.selectedPlayers != -1) {
+            if (filters.selectedPlayers >= 10) {
+                lstFiltered = lstFiltered.filter(item => item.maxPlayers >= filters.selectedPlayers);
 
-                } else {
-                    lstFiltered = lstFiltered.filter(item => filters.selectedPlayers >= item.minPlayers && filters.selectedPlayers <= item.maxPlayers);
-                }
+            } else {
+                lstFiltered = lstFiltered.filter(item => filters.selectedPlayers >= item.minPlayers && filters.selectedPlayers <= item.maxPlayers);
             }
         }
 
