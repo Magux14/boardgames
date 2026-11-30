@@ -1540,7 +1540,7 @@ export const lstGames = [
         difficulty: 2,
         img: 'rummy.webp',
         minutes: 20,
-        new: true
+        rank: 4
     },
     {
         name: 'El laberinto mágico',
@@ -1550,6 +1550,77 @@ export const lstGames = [
         difficulty: 2,
         img: 'el-laberinto-magico.webp',
         minutes: 20,
+        rank: 4
+    },
+    {
+        name: 'pelate',
+        desc: 'Compite para ser el primero en llevar a toda tu pandilla de prisioneros al helicóptero y escapar de la cárcel',
+        minPlayers: 2,
+        maxPlayers: 4,
+        difficulty: 3,
+        img: 'pelate.webp',
+        minutes: 30,
         new: true
     },
+    {
+        name: 'Twisted Cryptids',
+        desc: 'Controlas a una criatura legendaria (como Pie Grande, el Hombre Polilla, el Jackalope o la Rana de Loveland) que compite por convertirse en la leyenda más famosa del bosque sin ser atrapada.',
+        minPlayers: 2,
+        maxPlayers: 4,
+        difficulty: 4,
+        img: 'twisted-cryptids.webp',
+        minutes: 45,
+        new: true
+    },
+    {
+        name: 'Mind Bug',
+        desc: 'Un juego de cartas estratégico y rápido para dos jugadores, donde el objetivo es reducir a cero los puntos de vida del rival invocando criaturas y robando el control de las del oponente',
+        minPlayers: 2,
+        maxPlayers: 2,
+        difficulty: 4,
+        img: 'mind-bug.webp',
+        minutes: 20,
+        new: true
+    },
+    {
+        name: 'TKP (Total Party Kill)',
+        desc: 'Un juego cooperativo donde debes confiar en las habilidades de todos los personajes si quieres salir con del dungeon y conseguir el mayor número de tesoros posible.',
+        minPlayers: 2,
+        maxPlayers: 5,
+        difficulty: 4,
+        img: 'tkp.webp',
+        minutes: 20,
+        new: true
+    },
+    {
+        name: 'Got Five!',
+        desc: 'Un juego de mesa competitivo de lógica y deducción, en el que debes adivinar los cinco números ocultos en tu propio atril antes que los demás.',
+        minPlayers: 2,
+        maxPlayers: 4,
+        difficulty: 3,
+        img: 'got-five.webp',
+        minutes: 20,
+        rank: 5
+    },
+    {
+        name: 'Blaster Magnets',
+        desc: 'Un juego de mesa rápido de destreza y magnetismo, donde gana el primer jugador en quedarse sin imanes ("Blasters") en el tablero.',
+        minPlayers: 2,
+        maxPlayers: 4,
+        difficulty: 1,
+        img: 'blaster-magnets.webp',
+        minutes: 15,
+        rank: 5
+    },
+    {
+        name: 'Staccs',
+        desc: 'Un juego de cartas hexagonales, donde apilas cartas planas para formar una estructura que genera una ilusión óptica en 3D, ganando el primero en quedarse sin cartas.',
+        minPlayers: 1,
+        maxPlayers: 5,
+        difficulty: 2,
+        img: 'staccs.webp',
+        minutes: 20,
+        new: true
+    },
+
 ]
