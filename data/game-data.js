@@ -1620,7 +1620,7 @@ export const lstGames = [
         difficulty: 2,
         img: 'staccs.webp',
         minutes: 20,
-        new: true
+        rank: 2
     },
 
 ]
