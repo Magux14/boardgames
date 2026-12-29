@@ -1500,7 +1500,7 @@ export const lstGames = [
         difficulty: 2,
         img: 'oh-my-pigeons.webp',
         minutes: 15,
-        new: true,
+        rank: 3
     },
     {
         name: 'Red Carpet',
@@ -1530,7 +1530,7 @@ export const lstGames = [
         difficulty: 3,
         img: 'camel-up.webp',
         minutes: 30,
-        new: true
+        rank: 4
     },
     {
         name: 'Rummy',
@@ -1560,7 +1560,7 @@ export const lstGames = [
         difficulty: 3,
         img: 'pelate.webp',
         minutes: 30,
-        new: true
+        rank: 4
     },
     {
         name: 'Twisted Cryptids',
@@ -1621,6 +1621,36 @@ export const lstGames = [
         img: 'staccs.webp',
         minutes: 20,
         rank: 2
+    },
+    {
+        name: 'Magical Athlete',
+        desc: 'Elige a tu personaje mágico y gana las cuatro carreras, una carrerá de CAOS, efectos y pura diversión',
+        minPlayers: 2,
+        maxPlayers: 6,
+        difficulty: 2,
+        img: 'magical-athlete.webp',
+        minutes: 30,
+        rank: 5
+    },
+    {
+        name: 'Carcassonne',
+        desc: 'Formaremos un mapa con castillos, caminos, monasterios y campos. ¿Serás el que complete más construcciones?',
+        minPlayers: 2,
+        maxPlayers: 5,
+        difficulty: 3,
+        img: 'carcassonne.webp',
+        minutes: 45,
+        new: true
+    },
+    {
+        name: 'Numbertrap',
+        desc: 'Un juego de lógica y rompecabezas en el que debes encajar 10 fichas numéricas dentro de una bandeja siguiendo un código o reto inicial, dejando solo dos espacios vacíos al final',
+        minPlayers: 2,
+        maxPlayers: 5,
+        difficulty: 2,
+        img: 'numbertrap.webp',
+        minutes: 15,
+        new: true
     },
 
 ]
